@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, inital-scale=1.0">
+    <title>Currículo</title>
+</head>
+<body>
+    <h1>Arthur Henrique Dantas</h1>
+    <p>Brasileiro, Namorando, Procurando uma nova oportunidade.<hr></p>
+    <P>✉️E-mail: <a href="mailto:arthur.hdz7@gmail.com">arthur.hdz7@gmail.com</a></P>
+    <p>☎️Número de telefone: (99) 9999-9999<hr></p>
+    <h2>Formulação:</h2>
+    <P>Ensino Médio (Em andamento)</P>
+    <p>Curso Técnico da "Etec" (Em andamento)<hr></p>
+    <h2>Experiência:</h2>
+    <p>Estagiário na Prefeitura de Monte Alegre do Sul</p>
+</body>
+
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+<head>
+    <meta  charset="UTF-8">
+    <!-- Permite acentuação-->
+    <meta name="viewport" content="width=device-width, init-scale=1.0">
+    <!-- Faz o site rodar bem em celular -->
+    
+    <link rel="stylesheet" href="style.css">
+
+    <title>Formulário</title>
+</head>
+
+<body>
+    <h1>Formulário</h1>
+    <h2>Preencha os campos.</h2>
+    <p>
+        <label for="nome">Nome:</label><br>
+        <input type="text" id="nome" required>
+        <hr>
+    </p>
+ 
+    <p>
+        <label for="idade">Idade:</label><br>
+        <input type="number" id="idade" name="idade" min="0" step="1" oninput="this.value = this.value.replace(/[^0-9]/g, '')" size ="15px" required/>
+    </p>  
+
+    <p>
+        <label for="dob">Data de Nascimento:</label><br>
+        <input id="date" type="date" />
+        <hr>        
+    </p>
+
+    <p>
+        <label for="cidade">Cidade Natal:</label><br>
+        <input type="text" id="cidade" required>
+        <hr>
+    </p>
+
+    <p>
+        <label for="moradia">Moradia:</label><br>
+        <input type="text" id="moradia" required>
+        <hr>
+    </p>
+    
+    <p>
+        <label for="curso">Curso:</label><br>
+        <input type="text" id="curso" required>
+        <hr>        
+    </p>
+
+    <p>
+        <label for="termos">Aceito os termos e condições</label>
+        <input type="checkbox" id="termos" name="termos" required><br>
+        <button type="submit">Enviar</button>
+    </p>
+
+<div class="container">
+    <form action="#">
+
+        <div class="captcha-section">
+            <label>Verificação Humana</label>
+            <div Class="captcha-visual">
+                <div class="noise"></div>
+                <span class="captcha-code">A 7 X 2 P</span>
+                <div class="line"></div>
+            </div>
+            <input type="text" placeholder="Introduza o código" require>
+        </div>
+          
+    <footer class="rodape">
+        <p>© 2026 Feito por Arthur Henrique Dantas 3º DS ETC</p>
+    </footer>
+
+</body>
+
+</html>
